@@ -94,8 +94,6 @@ The GitHub Actions deployment workflow runs `npm ci` and `npm run build` before 
 
 The project is deployed with GitHub Pages through `.github/workflows/deploy.yml`. The workflow deploys when changes are pushed to `main` or when run manually from GitHub Actions.
 
-The workflow uses Node.js 20, builds the Vite application, uploads the `dist` directory, and deploys it to the GitHub Pages environment.
-
 ## Production URL
 
 https://rajparsaniya.github.io/kachufool/
