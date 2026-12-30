@@ -17,13 +17,14 @@ Kachufool is a browser-based trick-taking card game for one user and configurabl
 
 ## Tech Stack
 
-- TypeScript
 - React 18
+- React DOM 18
+- TypeScript 5
 - Vite 6
 - Chakra UI 2
 - Emotion
 - Framer Motion
-- Lodash
+- Lodash 4
 - ESLint 10
 - CSS
 
