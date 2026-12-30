@@ -103,4 +103,4 @@ The repository uses a GitHub Actions workflow that deploys the Vite build output
 
 ## Production URL
 
-https://rajparsaniya.github.io/kachufool/
+https://rajparsaniya.github.io/kachufool
