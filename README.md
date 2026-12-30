@@ -17,13 +17,14 @@ Kachufool is a browser-based trick-taking card game for one user and configurabl
 
 ## Tech Stack
 
-- TypeScript
 - React 18
+- React DOM 18
+- TypeScript 5
 - Vite 6
 - Chakra UI 2
 - Emotion
 - Framer Motion
-- Lodash
+- Lodash 4
 - ESLint 10
 - CSS
 
@@ -92,7 +93,7 @@ The GitHub Actions deployment workflow runs `npm ci` and `npm run build` before 
 
 ## Deployment
 
-The project is deployed with GitHub Pages through `.github/workflows/deploy.yml`. The workflow deploys when changes are pushed to `main` or when run manually from GitHub Actions.
+The repository uses a GitHub Actions workflow that deploys the Vite build output to GitHub Pages. A deployment runs on pushes to main and can also be started manually from the Actions tab.
 
 ## Production URL
 
