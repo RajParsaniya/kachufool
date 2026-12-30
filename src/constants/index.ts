@@ -1,5 +1,5 @@
 export const TITLE_TEXT: string = "Kachufool";
-export const FOOTER_TEXT: string = "Design By Raj Parsaniya";
+export const FOOTER_TEXT: string = "Designed By Raj Parsaniya";
 
 export const JUDGMENT_TEXT: string = "{0} / {1}";
 export const LETS_PLAY: string = "Let's Play!!";
@@ -41,4 +41,4 @@ export const FADE_IN_KEY_FRAME: string = "fadeIn";
 
 export const LOCAL_STORAGE_KEY: string = "kachufool";
 
-export const GITHUB_URL: string = "https://github.com/RajParsaniya";
+export const GITHUB_URL: string = "http://rajparsaniya.github.io";
