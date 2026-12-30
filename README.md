@@ -73,27 +73,33 @@ Kachufool is a browser-based trick-taking card game for one user and configurabl
 
 ## Local Installation & Setup
 
+Run these commands from the repository root:
+
 ```bash
 npm ci
 npm run dev
 ```
 
-The development server command is started from the repository root.
+Vite starts the local development server and prints the local address in the terminal.
+
+## Environment Variables
+
+No environment variables are required or referenced by this project.
 
 ## Available Scripts / Usage
 
 | Command | Purpose |
 | --- | --- |
 | `npm run dev` | Start the Vite development server |
-| `npm run build` | Run the TypeScript project build and create the production bundle |
-| `npm run lint` | Lint TypeScript and TSX files with zero warnings allowed |
-| `npm run preview` | Preview the built application locally |
+| `npm run build` | Run strict TypeScript compilation and create the production build in `dist` |
+| `npm run lint` | Run ESLint across TypeScript and TypeScript React files |
+| `npm run preview` | Preview the production build locally |
 
-The GitHub Actions deployment workflow runs `npm ci` and `npm run build` before publishing.
+The GitHub Actions deployment workflow runs `npm ci` followed by `npm run build`.
 
 ## Deployment
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` builds the Vite app and deploys its output to GitHub Pages. It runs on pushes to `main` and can also be started manually from the Actions tab.
+The repository uses a GitHub Actions workflow that deploys the Vite build output to GitHub Pages. A deployment runs on pushes to `main` and can also be started manually from the Actions tab.
 
 ## Production URL
 
