@@ -28,7 +28,7 @@ Kachufool is a browser-based trick-taking card game for one user and configurabl
 - ESLint 10
 - CSS
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
 .
@@ -37,29 +37,91 @@ Kachufool is a browser-based trick-taking card game for one user and configurabl
 │       └── deploy.yml
 ├── public/
 │   ├── assets/
-│   │   └── icon.svg
+│   │   └── *.svg
 │   ├── card/
 │   │   └── *.svg
 │   └── type/
-│       ├── clubs.svg
-│       ├── diamonds.svg
-│       ├── hearts.svg
-│       └── spades.svg
+│       └── *.svg
 ├── src/
 │   ├── components/
+│   │   ├── App.tsx
+│   │   ├── Body.tsx
+│   │   ├── CardType.tsx
+│   │   ├── Content.tsx
+│   │   ├── Game.tsx
+│   │   ├── Judgment.tsx
+│   │   ├── PlayerCard.tsx
+│   │   ├── Profile.tsx
+│   │   ├── Rank.tsx
+│   │   ├── Report.tsx
+│   │   ├── ReportDetails.tsx
+│   │   ├── Score.tsx
+│   │   ├── Table.tsx
+│   │   ├── TableCard.tsx
+│   │   └── index.ts
 │   ├── constants/
+│   │   └── index.ts
 │   ├── css/
+│   │   └── style.css
 │   ├── enums/
+│   │   ├── ECard.ts
+│   │   ├── ECardType.ts
+│   │   ├── EJudgment.ts
+│   │   ├── EPlayer.ts
+│   │   ├── ERound.ts
+│   │   ├── ETable.ts
+│   │   └── index.ts
 │   ├── hooks/
+│   │   ├── index.ts
+│   │   ├── useApp.ts
+│   │   ├── useCard.ts
+│   │   ├── useConfig.ts
+│   │   ├── useCore.ts
+│   │   ├── useDefaultValue.ts
+│   │   ├── useLocalStorage.ts
+│   │   ├── useMessage.ts
+│   │   ├── useReport.ts
+│   │   ├── useResource.ts
+│   │   ├── useStage.ts
+│   │   ├── useStatus.ts
+│   │   ├── useTable.ts
+│   │   ├── useToast.ts
+│   │   ├── useToastValue.ts
+│   │   └── useValue.ts
 │   ├── interfaces/
+│   │   ├── IConfig.ts
+│   │   ├── ILocalStorage.ts
+│   │   ├── IProfile.ts
+│   │   ├── IReport.ts
+│   │   ├── IRound.ts
+│   │   ├── IStage.ts
+│   │   ├── IStatus.ts
+│   │   └── index.ts
 │   ├── static/
+│   │   └── index.ts
 │   ├── theme/
+│   │   ├── button.ts
+│   │   ├── color.ts
+│   │   ├── index.ts
+│   │   ├── link.ts
+│   │   └── text.ts
 │   ├── type/
+│   │   └── index.ts
 │   ├── utils/
+│   │   ├── ArrayUtils.ts
+│   │   ├── JsonUtils.ts
+│   │   ├── ObjectUtils.ts
+│   │   ├── StringUtils.ts
+│   │   └── index.ts
 │   └── index.tsx
+├── .eslintrc.cjs
+├── .gitignore
+├── .prettierrc
+├── LICENSE
+├── README.md
 ├── index.html
-├── package.json
 ├── package-lock.json
+├── package.json
 ├── tsconfig.app.json
 ├── tsconfig.json
 ├── tsconfig.node.json
@@ -86,7 +148,7 @@ Vite starts the local development server and prints the local address in the ter
 
 No environment variables are required or referenced by this project.
 
-## Available Scripts / Usage
+## Available Scripts
 
 | Command | Purpose |
 | --- | --- |
