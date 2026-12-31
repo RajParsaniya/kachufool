@@ -133,7 +133,7 @@ Kachufool is a browser-based trick-taking card game for one user and configurabl
 - Node.js 20
 - npm
 
-## Local Installation & Setup
+## Local Installation
 
 Run these commands from the repository root:
 
