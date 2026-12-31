@@ -28,7 +28,7 @@ Kachufool is a browser-based trick-taking card game for one user and configurabl
 - ESLint 10
 - CSS
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
 .
@@ -148,7 +148,7 @@ Vite starts the local development server and prints the local address in the ter
 
 No environment variables are required or referenced by this project.
 
-## Available Scripts / Usage
+## Available Scripts
 
 | Command | Purpose |
 | --- | --- |
