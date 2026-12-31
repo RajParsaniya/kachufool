@@ -34,32 +34,29 @@ Kachufool is a browser-based trick-taking card game for one user and configurabl
 .
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml
 ├── public/
 │   ├── assets/
-│   │   └── icon.svg
 │   ├── card/
-│   │   └── *.svg
 │   └── type/
-│       ├── clubs.svg
-│       ├── diamonds.svg
-│       ├── hearts.svg
-│       └── spades.svg
-├── src/
-│   ├── components/
-│   ├── constants/
-│   ├── css/
-│   ├── enums/
-│   ├── hooks/
-│   ├── interfaces/
-│   ├── static/
-│   ├── theme/
-│   ├── type/
-│   ├── utils/
-│   └── index.tsx
+└── src/
+    ├── components/
+    ├── constants/
+    ├── css/
+    ├── enums/
+    ├── hooks/
+    ├── interfaces/
+    ├── static/
+    ├── theme/
+    ├── type/
+    └── utils/
+├── .eslintrc.cjs
+├── .gitignore
+├── .prettierrc
+├── LICENSE
+├── README.md
 ├── index.html
-├── package.json
 ├── package-lock.json
+├── package.json
 ├── tsconfig.app.json
 ├── tsconfig.json
 ├── tsconfig.node.json
